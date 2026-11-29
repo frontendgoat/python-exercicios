@@ -7,7 +7,7 @@ digite [1] para jogar papel
 digite [2] para jogar tesoura''')
 jogador = int(input('qual a sua jogada?'))
 
-if 0 < jogador <= 2:
+if 0 <= jogador <= 2:
     print('o computador jogou {} '.format(items[cpu]))
     print('você jogou {}'.format(items[jogador]))
 
