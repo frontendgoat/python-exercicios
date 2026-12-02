@@ -1,3 +1,4 @@
+
 sum = (input('digite algo: '))
 print( 'o tipo primitivo desse valor é {}'.format(type(sum)))
 print('só tem espacos? {}'.format(sum.isspace()))
