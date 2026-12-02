@@ -1,3 +1,4 @@
+#teste de manipulacao de cadeia de caracteres
 nome = input(' digite seu nome')
 es = len(nome) - nome.count(' ')
 d = nome.split()

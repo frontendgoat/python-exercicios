@@ -1,3 +1,4 @@
+#conversāo de moeda(levando o dólar como 5 reais)
 r= float(input('quanto dinheiro você tem? '))
 d= r / 5
 

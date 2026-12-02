@@ -1,7 +1,7 @@
 
-Sidades = 0
-Midades = 0
-f20 = 0
+Somaidades = 0
+Médiaidades = 0
+20 = 0
 parametro = 0
 mv = 'nenhum homen cadastrado'
 for c in range (1,5):
@@ -14,8 +14,8 @@ for c in range (1,5):
         parametro = idade
     if sexo == 'F' and idade < 20:
         f20 += 1
-    Sidades += idade
-Midades = Sidades / 4
+    Somaidades += idade
+Mediaidades = Somaidades / 4
 print(f' o homem mais velho e o de Nome {mv}')
 print(f'Existem {f20} mulheres abaixo de 20 anos no grupo.')
-print(f'a média de idades no grupo é {Midades:.2f}')
+print(f'a média de idades no grupo é {Mediaidades:.2f}')

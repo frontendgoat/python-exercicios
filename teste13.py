@@ -1,3 +1,4 @@
+# escolha de 4 pessoas
 from random import shuffle
 a1 = input('qual o nome do primeiro aluno?')
 a2 = input('qual o nome do segundo aluno?')

@@ -1,3 +1,4 @@
+#calculo da hipotenusa
 co = float(input('digite o valor do cateto oposto: '))
 ca = float(input('digite o valor do cateto adjascente: '))
 hipotenuse = ca ** 2 + co ** 2 

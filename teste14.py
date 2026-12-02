@@ -1,3 +1,4 @@
+#calculo de seno , cosseno e tangente
 import math
 angulo = float(input('qual e o angulo?'))
 seno = math.sin(math.radians(angulo))
