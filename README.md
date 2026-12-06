@@ -1,1 +1,1 @@
-exercícios da minha primeira semana de estudo de python 
+exercícios do meu estudo de python 
