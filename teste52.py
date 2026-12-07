@@ -23,3 +23,4 @@ while r != 5:
           print('finalizando o programa...')
     else:
           print('valor inválido')
+print('fim do programa')
