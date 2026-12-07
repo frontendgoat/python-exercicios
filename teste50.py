@@ -1,4 +1,5 @@
-sexo = 'masc'
-while sexo not in( 'M' , 'F'):
-    sexo = str(input('qual o sexo dessa pessoa? [m/f]: '))
-    
+exo = str(input('qual o sexo dessa pessoa? [m/f]: ')).strip().upper()[0]
+while sexo not in 'MF':
+    print('dados inválidos.')
+    sexo = str(input('qual o sexo dessa pessoa? [m/f]: ')).upper().strip()[0]
+print('cadastrado!')
