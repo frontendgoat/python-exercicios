@@ -1,12 +1,14 @@
 from random import randint
-rodada = 0 
+rodada = escolha = n = 0 
+tipo = ''
 while True:
     computador = randint(0,10)
-    escolha = int(input('digite 1 para ser par e 2 para impar: '))
-    n = int(input('digite um número de 0 a 10: \n'))
+    while escolha not in (1,2):
+        escolha = int(input('digite 1 para ser par e 2 para impar: '))
+
+    while n > 10 or n < 10:
+     n = int(input('digite um número de 0 a 10: \n'))
     soma = computador + n
-    if  n > 10 or n < 0:
-        print('valor inválido,tente novamente.')
 
     if escolha == 1:
         if (soma % 2 ==0):
