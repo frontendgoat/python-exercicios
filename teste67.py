@@ -1,20 +1,15 @@
 brasileirao = ['flamengo','palmeiras','cruzeiro','fluminense','bahia','athletico pr','santos','bragantino','vasco da gama','athletico mg','sao paulo','corinthias','coritiba','ec vitoria','mirassol','gremio','botafogo','intenacional','remo','chapecoense']
 
 print('os 5 primeiros colocados são: ')
-for c in range (0,5):
-    print(brasileirao [c])
+print(brasileirao [0:5])
 print('='*20 )
 
-print('os últimos colocados são: ')
-for c in range ( -1, -6, -1):
-    print(brasileirao[c])
+print('\n os últimos colocados são: ')
+print(brasileirao[-5:])
 
-print('os times organizados em ordem alfabética são:')
-print(sorted(brasileirao))
-
-time = str(input('qual time deseja saber a posicao na tabela?')).strip()
-while time not in brasileirao:
-    print('time inválido. tente novamente')
-    time = str(input('qual time deseja saber a posicao na tabela?')).strip()
-print(f'o time {time} esta na posicao {brasileirao.index(time) + 1} da tabela')
-
+while True:
+    time = str(input('de qual time deseja saber a posiçao? ')).strip().lower()
+    if time in brasileirao:
+        break
+    print('tente novamente.')
+print(f'o time escrito esta na posicao {brasileirao.index(time) +1}')
