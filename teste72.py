@@ -1,21 +1,27 @@
-maior = menor = spos = bpos  = 0
+c = 0
 lista = list()
-for cont1 in range(0,5):
+
+for c in range(0,5):
     lista.append(int(input('digite um número: ')))
-print('=' * 20)
-for pos , v in enumerate(lista):
-    if pos == 0:
-        maior = v
-        menor = v
-        spos = pos
-        bpos = pos
+
+    if c == 0: 
+        mai = men = lista[c]
     else:
-        if v > maior:
-            maior = v
-            bpos = pos
-        elif v < menor:
-            menor = v
-            spos = pos
+        if lista[c] > mai:
+            mai = lista[c]
+        if lista[c] < men:
+            men = lista[c]
+
+
 print(f'voce digitou os valores {lista}')
-print('=' * 20)
-print(f'o maior valor foi {maior} na posicao {bpos}  \no menor valor foi {menor} na posicao {spos}')
+print(f'o maior valor foi {mai}  na posiçao',end = ' ' )
+for i , v in enumerate(lista):
+    if v == mai:
+        print(f'{i}..',end ='')
+print()
+
+print(f'o menor valor foi {men} na posicao ' end = ' ')
+for i , v in enumerate(lista):
+    if v == men:
+        print(f'{i}..', end = '')
+
