@@ -19,8 +19,7 @@ for i , v in enumerate(lista):
     if v == mai:
         print(f'{i}..',end ='')
 print()
-
-print(f'o menor valor foi {men} na posicao ' end = ' ')
+print(f'o menor valor foi {men} na posicao ', end = ' ')
 for i , v in enumerate(lista):
     if v == men:
         print(f'{i}..', end = '')
