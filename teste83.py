@@ -24,7 +24,7 @@ print('='* 30)
 
 print(f'{"ALUNO":<4}  {"NOME":^13} {"MÉDIA":>8}')
 
-for i , (nome, notas, media) in enumerate(alunos):
+for i , (nome, media) in enumerate(alunos):
     print(f'{i:<4}  {nome:^13} {media:>8.1f}')
 
 while True:
@@ -38,6 +38,6 @@ while True:
     if 0 <= flag < len(alunos):  
         print('='* 30 )
         print(f'notas de {alunos[flag][0]} : {alunos[flag][1][0]:.1f} e {alunos[flag][1][1]:.1f}')
-
+        print('='* 30 )
     else: 
         print('aluno nao encontrado.')

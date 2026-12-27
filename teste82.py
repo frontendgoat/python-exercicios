@@ -8,7 +8,8 @@ print('='*30)
 print(f'{"ALEATORIZADOR SENNA":^30}')
 print('='*30)
 
-quant = int(input('quantas vezes quer sortear?'))
+quant = int(input('quantas vezes quer sortear? '))
+print('<' * 5,f'SORTEANDO {quant} JOGOS','>' *5)
 for v in range (0, quant):
     sleep(0.5)
     while len(dados) < 6:
@@ -18,8 +19,6 @@ for v in range (0, quant):
 
     dados.sort()
     jogos.append(dados[:])
-
-    print(jogos[v])
     dados.clear()
-
+    print(jogos[v])
 print('='*30)
