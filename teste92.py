@@ -1,7 +1,8 @@
 def linha(txt):
-    print('='*20)
-    print(f'{txt:^20}')
-    print('='*20)
+    tam = len(txt) + 6
+    print('='*tam)
+    print(f'{txt:^{tam}}')
+    print('='*tam)
 
 escrita = str(input('deseja oque no titulo?: '))
 linha(escrita)
